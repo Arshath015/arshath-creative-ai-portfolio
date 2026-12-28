@@ -1,0 +1,2203 @@
+{
+  "profile": {
+    "avatarUrl": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/profile/my-pic.png",
+    "resumeUrl": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/profile/arshath-farwyz-ai-creative-engineer-resume.pdf"
+  },
+  "categories": [
+    {
+      "id": "ai-human-model",
+      "title": "AI Human Model",
+      "slug": "ai-human-model",
+      "totalItems": 19,
+      "subcategories": [],
+      "items": [
+        {
+          "id": "ai-human-model/ai-human-model-character.pdf",
+          "title": "AI Human Model Character",
+          "type": "document",
+          "extension": ".pdf",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-human-model/ai-human-model-character.pdf"
+        },
+        {
+          "id": "ai-human-model/female1-1.png",
+          "title": "female1 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-human-model/female1-1.png"
+        },
+        {
+          "id": "ai-human-model/female1.png",
+          "title": "female1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-human-model/female1.png"
+        },
+        {
+          "id": "ai-human-model/female2-1.png",
+          "title": "female2 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-human-model/female2-1.png"
+        },
+        {
+          "id": "ai-human-model/female2.png",
+          "title": "female2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-human-model/female2.png"
+        },
+        {
+          "id": "ai-human-model/female3-1.png",
+          "title": "female3 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-human-model/female3-1.png"
+        },
+        {
+          "id": "ai-human-model/female3.png",
+          "title": "female3",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-human-model/female3.png"
+        },
+        {
+          "id": "ai-human-model/female4-1.png",
+          "title": "female4 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-human-model/female4-1.png"
+        },
+        {
+          "id": "ai-human-model/female4.png",
+          "title": "female4",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-human-model/female4.png"
+        },
+        {
+          "id": "ai-human-model/female5-1.png",
+          "title": "female5 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-human-model/female5-1.png"
+        },
+        {
+          "id": "ai-human-model/female5.png",
+          "title": "female5",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-human-model/female5.png"
+        },
+        {
+          "id": "ai-human-model/male1-1.png",
+          "title": "male1 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-human-model/male1-1.png"
+        },
+        {
+          "id": "ai-human-model/male1.png",
+          "title": "male1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-human-model/male1.png"
+        },
+        {
+          "id": "ai-human-model/male2-1.png",
+          "title": "male2 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-human-model/male2-1.png"
+        },
+        {
+          "id": "ai-human-model/male2.png",
+          "title": "male2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-human-model/male2.png"
+        },
+        {
+          "id": "ai-human-model/male3-1.png",
+          "title": "male3 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-human-model/male3-1.png"
+        },
+        {
+          "id": "ai-human-model/male3.png",
+          "title": "male3",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-human-model/male3.png"
+        },
+        {
+          "id": "ai-human-model/male4-1.png",
+          "title": "male4 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-human-model/male4-1.png"
+        },
+        {
+          "id": "ai-human-model/male4.png",
+          "title": "male4",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-human-model/male4.png"
+        }
+      ]
+    },
+    {
+      "id": "ai-packaging-design",
+      "title": "AI Packaging Design",
+      "slug": "ai-packaging-design",
+      "totalItems": 4,
+      "subcategories": [],
+      "items": [
+        {
+          "id": "ai-packaging-design/1.png",
+          "title": "1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-packaging-design/1.png"
+        },
+        {
+          "id": "ai-packaging-design/2.png",
+          "title": "2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-packaging-design/2.png"
+        },
+        {
+          "id": "ai-packaging-design/3.png",
+          "title": "3",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-packaging-design/3.png"
+        },
+        {
+          "id": "ai-packaging-design/4.png",
+          "title": "4",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-packaging-design/4.png"
+        }
+      ]
+    },
+    {
+      "id": "ai-tool-test-for-video-gen",
+      "title": "AI tool test for video gen",
+      "slug": "ai-tool-test-for-video-gen",
+      "totalItems": 13,
+      "subcategories": [],
+      "items": [
+        {
+          "id": "ai-tool-test-for-video-gen/adobe-firely.mp4",
+          "title": "Adobe firely",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-tool-test-for-video-gen/adobe-firely.mp4"
+        },
+        {
+          "id": "ai-tool-test-for-video-gen/genspark-image.png",
+          "title": "Genspark image",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-tool-test-for-video-gen/genspark-image.png"
+        },
+        {
+          "id": "ai-tool-test-for-video-gen/hailuo.mp4",
+          "title": "Hailuo",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-tool-test-for-video-gen/hailuo.mp4"
+        },
+        {
+          "id": "ai-tool-test-for-video-gen/kling.mp4",
+          "title": "kling",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-tool-test-for-video-gen/kling.mp4"
+        },
+        {
+          "id": "ai-tool-test-for-video-gen/lumalabs.mp4",
+          "title": "lumalabs",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-tool-test-for-video-gen/lumalabs.mp4"
+        },
+        {
+          "id": "ai-tool-test-for-video-gen/pika.mp4",
+          "title": "pika",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-tool-test-for-video-gen/pika.mp4"
+        },
+        {
+          "id": "ai-tool-test-for-video-gen/pixverse.mp4",
+          "title": "pixverse",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-tool-test-for-video-gen/pixverse.mp4"
+        },
+        {
+          "id": "ai-tool-test-for-video-gen/runwayml.mp4",
+          "title": "runwayml",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-tool-test-for-video-gen/runwayml.mp4"
+        },
+        {
+          "id": "ai-tool-test-for-video-gen/sora.mp4",
+          "title": "sora",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-tool-test-for-video-gen/sora.mp4"
+        },
+        {
+          "id": "ai-tool-test-for-video-gen/sora2.mp4",
+          "title": "Sora2",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-tool-test-for-video-gen/sora2.mp4"
+        },
+        {
+          "id": "ai-tool-test-for-video-gen/synthesia.mp4",
+          "title": "Synthesia",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-tool-test-for-video-gen/synthesia.mp4"
+        },
+        {
+          "id": "ai-tool-test-for-video-gen/veo1.mp4",
+          "title": "veo1",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-tool-test-for-video-gen/veo1.mp4"
+        },
+        {
+          "id": "ai-tool-test-for-video-gen/veo2.mp4",
+          "title": "veo2",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-tool-test-for-video-gen/veo2.mp4"
+        }
+      ]
+    },
+    {
+      "id": "ai-video-s-model-concept-for-clothing-brand",
+      "title": "AI Videos Model Concept for Clothing brand",
+      "slug": "ai-video-s-model-concept-for-clothing-brand",
+      "totalItems": 6,
+      "subcategories": [],
+      "items": [
+        {
+          "id": "ai-video-s-model-concept-for-clothing-brand/1-1.png",
+          "title": "1 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-video-s-model-concept-for-clothing-brand/1-1.png"
+        },
+        {
+          "id": "ai-video-s-model-concept-for-clothing-brand/1.png",
+          "title": "1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-video-s-model-concept-for-clothing-brand/1.png"
+        },
+        {
+          "id": "ai-video-s-model-concept-for-clothing-brand/2.png",
+          "title": "2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-video-s-model-concept-for-clothing-brand/2.png"
+        },
+        {
+          "id": "ai-video-s-model-concept-for-clothing-brand/3.png",
+          "title": "3",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-video-s-model-concept-for-clothing-brand/3.png"
+        },
+        {
+          "id": "ai-video-s-model-concept-for-clothing-brand/4.png",
+          "title": "4",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-video-s-model-concept-for-clothing-brand/4.png"
+        },
+        {
+          "id": "ai-video-s-model-concept-for-clothing-brand/5.png",
+          "title": "5",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/ai-video-s-model-concept-for-clothing-brand/5.png"
+        }
+      ]
+    },
+    {
+      "id": "cad-conversion",
+      "title": "CAD Conversion",
+      "slug": "cad-conversion",
+      "totalItems": 19,
+      "subcategories": [],
+      "items": [
+        {
+          "id": "cad-conversion/1-1.png",
+          "title": "1 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cad-conversion/1-1.png"
+        },
+        {
+          "id": "cad-conversion/1.png",
+          "title": "1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cad-conversion/1.png"
+        },
+        {
+          "id": "cad-conversion/10-1.png",
+          "title": "10 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cad-conversion/10-1.png"
+        },
+        {
+          "id": "cad-conversion/10.png",
+          "title": "10",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cad-conversion/10.png"
+        },
+        {
+          "id": "cad-conversion/17-1.png",
+          "title": "17 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cad-conversion/17-1.png"
+        },
+        {
+          "id": "cad-conversion/17.jpeg",
+          "title": "17",
+          "type": "image",
+          "extension": ".jpeg",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cad-conversion/17.jpeg"
+        },
+        {
+          "id": "cad-conversion/2-1.png",
+          "title": "2 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cad-conversion/2-1.png"
+        },
+        {
+          "id": "cad-conversion/2.jpg",
+          "title": "2",
+          "type": "image",
+          "extension": ".jpg",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cad-conversion/2.jpg"
+        },
+        {
+          "id": "cad-conversion/3-1.png",
+          "title": "3 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cad-conversion/3-1.png"
+        },
+        {
+          "id": "cad-conversion/3-2.png",
+          "title": "3 2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cad-conversion/3-2.png"
+        },
+        {
+          "id": "cad-conversion/3.jpg",
+          "title": "3",
+          "type": "image",
+          "extension": ".jpg",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cad-conversion/3.jpg"
+        },
+        {
+          "id": "cad-conversion/3.webp",
+          "title": "3",
+          "type": "image",
+          "extension": ".webp",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cad-conversion/3.webp"
+        },
+        {
+          "id": "cad-conversion/4-1.png",
+          "title": "4 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cad-conversion/4-1.png"
+        },
+        {
+          "id": "cad-conversion/4.jpeg",
+          "title": "4",
+          "type": "image",
+          "extension": ".jpeg",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cad-conversion/4.jpeg"
+        },
+        {
+          "id": "cad-conversion/5-1.png",
+          "title": "5 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cad-conversion/5-1.png"
+        },
+        {
+          "id": "cad-conversion/5.webp",
+          "title": "5",
+          "type": "image",
+          "extension": ".webp",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cad-conversion/5.webp"
+        },
+        {
+          "id": "cad-conversion/7.png",
+          "title": "7",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cad-conversion/7.png"
+        },
+        {
+          "id": "cad-conversion/9-1.png",
+          "title": "9 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cad-conversion/9-1.png"
+        },
+        {
+          "id": "cad-conversion/9.jpg",
+          "title": "9",
+          "type": "image",
+          "extension": ".jpg",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cad-conversion/9.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cosmetics-foundation-catalogue-asset-creations-per-skus",
+      "title": "Cosmetics Foundation Catalogue Asset creations per SKUs",
+      "slug": "cosmetics-foundation-catalogue-asset-creations-per-skus",
+      "totalItems": 40,
+      "subcategories": [
+        "aof-dewy-shade-05",
+        "aof-dewy-shade-07",
+        "aof-dewy-shade-15",
+        "aof-dewy-shade-20",
+        "aof-dewy-shade-47"
+      ],
+      "items": [
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-05/foundation-05-environment-1.png",
+          "title": "foundation 05 environment 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-05",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-05/foundation-05-environment-1.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-05/foundation-05-environment-2.png",
+          "title": "foundation 05 environment 2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-05",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-05/foundation-05-environment-2.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-05/foundation-05-hand.png",
+          "title": "foundation 05 hand",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-05",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-05/foundation-05-hand.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-05/foundation-05-model-1.png",
+          "title": "foundation 05 model 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-05",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-05/foundation-05-model-1.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-05/foundation-05-model-2.png",
+          "title": "foundation 05 model 2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-05",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-05/foundation-05-model-2.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-05/foundation-05-studio.png",
+          "title": "foundation 05 studio",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-05",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-05/foundation-05-studio.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-05/foundation-05-texture.png",
+          "title": "foundation 05 texture",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-05",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-05/foundation-05-texture.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-05.jpg",
+          "title": "AOF Dewy Shade 05",
+          "type": "image",
+          "extension": ".jpg",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-05.jpg"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-07/foundation-07-environment-1.png",
+          "title": "foundation 07 environment 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-07",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-07/foundation-07-environment-1.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-07/foundation-07-environment-2.png",
+          "title": "foundation 07 environment 2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-07",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-07/foundation-07-environment-2.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-07/foundation-07-hand.png",
+          "title": "foundation 07 hand",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-07",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-07/foundation-07-hand.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-07/foundation-07-model-1.png",
+          "title": "foundation 07 model 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-07",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-07/foundation-07-model-1.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-07/foundation-07-model-2.png",
+          "title": "foundation 07 model 2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-07",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-07/foundation-07-model-2.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-07/foundation-07-studio.png",
+          "title": "foundation 07 studio",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-07",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-07/foundation-07-studio.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-07/foundation-07-texture.png",
+          "title": "foundation 07 texture",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-07",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-07/foundation-07-texture.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-07.jpg",
+          "title": "AOF Dewy Shade 07",
+          "type": "image",
+          "extension": ".jpg",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-07.jpg"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-15/1.png",
+          "title": "1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-15",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-15/1.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-15/2.png",
+          "title": "2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-15",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-15/2.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-15/3.png",
+          "title": "3",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-15",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-15/3.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-15/4.png",
+          "title": "4",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-15",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-15/4.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-15/5.png",
+          "title": "5",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-15",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-15/5.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-15/6.png",
+          "title": "6",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-15",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-15/6.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-15/7.png",
+          "title": "7",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-15",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-15/7.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-15.jpg",
+          "title": "AOF Dewy Shade 15",
+          "type": "image",
+          "extension": ".jpg",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-15.jpg"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-20/1.png",
+          "title": "1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-20",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-20/1.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-20/2.png",
+          "title": "2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-20",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-20/2.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-20/3.png",
+          "title": "3",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-20",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-20/3.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-20/4.png",
+          "title": "4",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-20",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-20/4.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-20/5.png",
+          "title": "5",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-20",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-20/5.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-20/6.png",
+          "title": "6",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-20",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-20/6.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-20/7.png",
+          "title": "7",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-20",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-20/7.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-20.jpg",
+          "title": "AOF Dewy Shade 20",
+          "type": "image",
+          "extension": ".jpg",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-20.jpg"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-47/1.png",
+          "title": "1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-47",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-47/1.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-47/2.png",
+          "title": "2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-47",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-47/2.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-47/3.png",
+          "title": "3",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-47",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-47/3.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-47/4.png",
+          "title": "4",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-47",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-47/4.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-47/5.png",
+          "title": "5",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-47",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-47/5.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-47/6.png",
+          "title": "6",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-47",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-47/6.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-47/7.png",
+          "title": "7",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "aof-dewy-shade-47",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-47/7.png"
+        },
+        {
+          "id": "cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-47.jpg",
+          "title": "AOF Dewy Shade 47",
+          "type": "image",
+          "extension": ".jpg",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-foundation-catalogue-asset-creations-per-skus/aof-dewy-shade-47.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus",
+      "title": "Cosmetics Lipstic Catalogue Asset creations per SKUs",
+      "slug": "cosmetics-lipstic-catalogue-asset-creations-per-skus",
+      "totalItems": 40,
+      "subcategories": [
+        "1",
+        "13",
+        "15",
+        "17",
+        "4"
+      ],
+      "items": [
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/1/1.png",
+          "title": "1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "1",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/1/1.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/1/2.png",
+          "title": "2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "1",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/1/2.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/1/3.png",
+          "title": "3",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "1",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/1/3.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/1/4.png",
+          "title": "4",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "1",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/1/4.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/1/5.png",
+          "title": "5",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "1",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/1/5.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/1/6.png",
+          "title": "6",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "1",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/1/6.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/1/7.png",
+          "title": "7",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "1",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/1/7.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/1.jpg",
+          "title": "1",
+          "type": "image",
+          "extension": ".jpg",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/1.jpg"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/13/lipstick-pop-environment-1.png",
+          "title": "lipstick pop environment 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "13",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/13/lipstick-pop-environment-1.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/13/lipstick-pop-environment-2.png",
+          "title": "lipstick pop environment 2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "13",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/13/lipstick-pop-environment-2.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/13/lipstick-pop-hand.png",
+          "title": "lipstick pop hand",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "13",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/13/lipstick-pop-hand.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/13/lipstick-pop-model-1.png",
+          "title": "lipstick pop model 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "13",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/13/lipstick-pop-model-1.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/13/lipstick-pop-model-2.png",
+          "title": "lipstick pop model 2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "13",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/13/lipstick-pop-model-2.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/13/lipstick-pop-studio.png",
+          "title": "lipstick pop studio",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "13",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/13/lipstick-pop-studio.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/13/lipstick-pop-texture.png",
+          "title": "lipstick pop texture",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "13",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/13/lipstick-pop-texture.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/13.jpg",
+          "title": "13",
+          "type": "image",
+          "extension": ".jpg",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/13.jpg"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/15/1.png",
+          "title": "1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "15",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/15/1.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/15/2.png",
+          "title": "2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "15",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/15/2.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/15/3.png",
+          "title": "3",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "15",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/15/3.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/15/4.png",
+          "title": "4",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "15",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/15/4.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/15/5.png",
+          "title": "5",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "15",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/15/5.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/15/6.png",
+          "title": "6",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "15",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/15/6.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/15/7.png",
+          "title": "7",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "15",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/15/7.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/15.jpg",
+          "title": "15",
+          "type": "image",
+          "extension": ".jpg",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/15.jpg"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/17/1.png",
+          "title": "1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "17",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/17/1.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/17/2.png",
+          "title": "2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "17",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/17/2.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/17/3.png",
+          "title": "3",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "17",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/17/3.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/17/4.png",
+          "title": "4",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "17",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/17/4.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/17/5.png",
+          "title": "5",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "17",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/17/5.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/17/6.png",
+          "title": "6",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "17",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/17/6.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/17/7.png",
+          "title": "7",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "17",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/17/7.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/17.jpg",
+          "title": "17",
+          "type": "image",
+          "extension": ".jpg",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/17.jpg"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/4/1.png",
+          "title": "1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "4",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/4/1.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/4/2.png",
+          "title": "2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "4",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/4/2.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/4/3.png",
+          "title": "3",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "4",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/4/3.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/4/4.png",
+          "title": "4",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "4",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/4/4.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/4/5.png",
+          "title": "5",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "4",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/4/5.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/4/6.png",
+          "title": "6",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "4",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/4/6.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/4/7.png",
+          "title": "7",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "4",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/4/7.png"
+        },
+        {
+          "id": "cosmetics-lipstic-catalogue-asset-creations-per-skus/4.jpg",
+          "title": "4",
+          "type": "image",
+          "extension": ".jpg",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/cosmetics-lipstic-catalogue-asset-creations-per-skus/4.jpg"
+        }
+      ]
+    },
+    {
+      "id": "food-product-ai-ad-and-content-writing-and-generation",
+      "title": "Food Product AI Ad and Content writing and generation",
+      "slug": "food-product-ai-ad-and-content-writing-and-generation",
+      "totalItems": 4,
+      "subcategories": [],
+      "items": [
+        {
+          "id": "food-product-ai-ad-and-content-writing-and-generation/cinematic-snack-packet-reel-generation.mp4",
+          "title": "Cinematic Snack Packet Reel Generation",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/food-product-ai-ad-and-content-writing-and-generation/cinematic-snack-packet-reel-generation.mp4"
+        },
+        {
+          "id": "food-product-ai-ad-and-content-writing-and-generation/cinematic-tiramisu-mascot-reel-generation.mp4",
+          "title": "Cinematic Tiramisu Mascot Reel Generation",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/food-product-ai-ad-and-content-writing-and-generation/cinematic-tiramisu-mascot-reel-generation.mp4"
+        },
+        {
+          "id": "food-product-ai-ad-and-content-writing-and-generation/output1.mp4",
+          "title": "Output1",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/food-product-ai-ad-and-content-writing-and-generation/output1.mp4"
+        },
+        {
+          "id": "food-product-ai-ad-and-content-writing-and-generation/snack-packet-confrontation-cinematic-video.mp4",
+          "title": "Snack Packet Confrontation Cinematic Video",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/food-product-ai-ad-and-content-writing-and-generation/snack-packet-confrontation-cinematic-video.mp4"
+        }
+      ]
+    },
+    {
+      "id": "interior-designing-and-furnitures-using-ai",
+      "title": "Interior Designing and Furnitures using AI",
+      "slug": "interior-designing-and-furnitures-using-ai",
+      "totalItems": 11,
+      "subcategories": [
+        "furniture-breakdown",
+        "product-concept"
+      ],
+      "items": [
+        {
+          "id": "interior-designing-and-furnitures-using-ai/furniture-breakdown/1.png",
+          "title": "1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "furniture-breakdown",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/interior-designing-and-furnitures-using-ai/furniture-breakdown/1.png"
+        },
+        {
+          "id": "interior-designing-and-furnitures-using-ai/furniture-breakdown/2.png",
+          "title": "2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "furniture-breakdown",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/interior-designing-and-furnitures-using-ai/furniture-breakdown/2.png"
+        },
+        {
+          "id": "interior-designing-and-furnitures-using-ai/furniture-breakdown/3.png",
+          "title": "3",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "furniture-breakdown",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/interior-designing-and-furnitures-using-ai/furniture-breakdown/3.png"
+        },
+        {
+          "id": "interior-designing-and-furnitures-using-ai/furniture-breakdown/4.png",
+          "title": "4",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "furniture-breakdown",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/interior-designing-and-furnitures-using-ai/furniture-breakdown/4.png"
+        },
+        {
+          "id": "interior-designing-and-furnitures-using-ai/furniture-breakdown/5.png",
+          "title": "5",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "furniture-breakdown",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/interior-designing-and-furnitures-using-ai/furniture-breakdown/5.png"
+        },
+        {
+          "id": "interior-designing-and-furnitures-using-ai/product-concept/1.png",
+          "title": "1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "product-concept",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/interior-designing-and-furnitures-using-ai/product-concept/1.png"
+        },
+        {
+          "id": "interior-designing-and-furnitures-using-ai/product-concept/2.png",
+          "title": "2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "product-concept",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/interior-designing-and-furnitures-using-ai/product-concept/2.png"
+        },
+        {
+          "id": "interior-designing-and-furnitures-using-ai/product-concept/3.png",
+          "title": "3",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "product-concept",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/interior-designing-and-furnitures-using-ai/product-concept/3.png"
+        },
+        {
+          "id": "interior-designing-and-furnitures-using-ai/product-concept/4.png",
+          "title": "4",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "product-concept",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/interior-designing-and-furnitures-using-ai/product-concept/4.png"
+        },
+        {
+          "id": "interior-designing-and-furnitures-using-ai/product-concept/5.png",
+          "title": "5",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "product-concept",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/interior-designing-and-furnitures-using-ai/product-concept/5.png"
+        },
+        {
+          "id": "interior-designing-and-furnitures-using-ai/product-concept/6.png",
+          "title": "6",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "product-concept",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/interior-designing-and-furnitures-using-ai/product-concept/6.png"
+        }
+      ]
+    },
+    {
+      "id": "meta-ads-google-ads-creatives",
+      "title": "Meta ads Google ads Creatives",
+      "slug": "meta-ads-google-ads-creatives",
+      "totalItems": 18,
+      "subcategories": [
+        "images",
+        "videos-ai-scripting-frame-gen-scene-gen-voiceover",
+        "videos-ai-scripting-frame-gen-scene-gen-voiceover/long-form-details-product-videos",
+        "videos-ai-scripting-frame-gen-scene-gen-voiceover/short-form-videos-for-ad"
+      ],
+      "items": [
+        {
+          "id": "meta-ads-google-ads-creatives/images/1.png",
+          "title": "1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "images",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/meta-ads-google-ads-creatives/images/1.png"
+        },
+        {
+          "id": "meta-ads-google-ads-creatives/images/2.png",
+          "title": "2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "images",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/meta-ads-google-ads-creatives/images/2.png"
+        },
+        {
+          "id": "meta-ads-google-ads-creatives/images/3.png",
+          "title": "3",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "images",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/meta-ads-google-ads-creatives/images/3.png"
+        },
+        {
+          "id": "meta-ads-google-ads-creatives/images/4.png",
+          "title": "4",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "images",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/meta-ads-google-ads-creatives/images/4.png"
+        },
+        {
+          "id": "meta-ads-google-ads-creatives/images/5.png",
+          "title": "5",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "images",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/meta-ads-google-ads-creatives/images/5.png"
+        },
+        {
+          "id": "meta-ads-google-ads-creatives/images/6.png",
+          "title": "6",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "images",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/meta-ads-google-ads-creatives/images/6.png"
+        },
+        {
+          "id": "meta-ads-google-ads-creatives/images/7.png",
+          "title": "7",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "images",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/meta-ads-google-ads-creatives/images/7.png"
+        },
+        {
+          "id": "meta-ads-google-ads-creatives/images/8.png",
+          "title": "8",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "images",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/meta-ads-google-ads-creatives/images/8.png"
+        },
+        {
+          "id": "meta-ads-google-ads-creatives/videos-ai-scripting-frame-gen-scene-gen-voiceover/long-form-details-product-videos/script1-updated.mp4",
+          "title": "Script1 updated",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": "videos-ai-scripting-frame-gen-scene-gen-voiceover/long-form-details-product-videos",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/meta-ads-google-ads-creatives/videos-ai-scripting-frame-gen-scene-gen-voiceover/long-form-details-product-videos/script1-updated.mp4"
+        },
+        {
+          "id": "meta-ads-google-ads-creatives/videos-ai-scripting-frame-gen-scene-gen-voiceover/long-form-details-product-videos/script2-updated.mp4",
+          "title": "Script2 updated",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": "videos-ai-scripting-frame-gen-scene-gen-voiceover/long-form-details-product-videos",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/meta-ads-google-ads-creatives/videos-ai-scripting-frame-gen-scene-gen-voiceover/long-form-details-product-videos/script2-updated.mp4"
+        },
+        {
+          "id": "meta-ads-google-ads-creatives/videos-ai-scripting-frame-gen-scene-gen-voiceover/long-form-details-product-videos/script3-updated.mp4",
+          "title": "script3 updated",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": "videos-ai-scripting-frame-gen-scene-gen-voiceover/long-form-details-product-videos",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/meta-ads-google-ads-creatives/videos-ai-scripting-frame-gen-scene-gen-voiceover/long-form-details-product-videos/script3-updated.mp4"
+        },
+        {
+          "id": "meta-ads-google-ads-creatives/videos-ai-scripting-frame-gen-scene-gen-voiceover/long-form-details-product-videos/script4-updated.mp4",
+          "title": "script4 updated",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": "videos-ai-scripting-frame-gen-scene-gen-voiceover/long-form-details-product-videos",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/meta-ads-google-ads-creatives/videos-ai-scripting-frame-gen-scene-gen-voiceover/long-form-details-product-videos/script4-updated.mp4"
+        },
+        {
+          "id": "meta-ads-google-ads-creatives/videos-ai-scripting-frame-gen-scene-gen-voiceover/long-form-details-product-videos/script5-updaated.mp4",
+          "title": "script5 updaated",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": "videos-ai-scripting-frame-gen-scene-gen-voiceover/long-form-details-product-videos",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/meta-ads-google-ads-creatives/videos-ai-scripting-frame-gen-scene-gen-voiceover/long-form-details-product-videos/script5-updaated.mp4"
+        },
+        {
+          "id": "meta-ads-google-ads-creatives/videos-ai-scripting-frame-gen-scene-gen-voiceover/short-form-videos-for-ad/s-script1-updated.mp4",
+          "title": "S.script1 updated",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": "videos-ai-scripting-frame-gen-scene-gen-voiceover/short-form-videos-for-ad",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/meta-ads-google-ads-creatives/videos-ai-scripting-frame-gen-scene-gen-voiceover/short-form-videos-for-ad/s-script1-updated.mp4"
+        },
+        {
+          "id": "meta-ads-google-ads-creatives/videos-ai-scripting-frame-gen-scene-gen-voiceover/short-form-videos-for-ad/s-script3-updated.mp4",
+          "title": "S.script3 updated",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": "videos-ai-scripting-frame-gen-scene-gen-voiceover/short-form-videos-for-ad",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/meta-ads-google-ads-creatives/videos-ai-scripting-frame-gen-scene-gen-voiceover/short-form-videos-for-ad/s-script3-updated.mp4"
+        },
+        {
+          "id": "meta-ads-google-ads-creatives/videos-ai-scripting-frame-gen-scene-gen-voiceover/short-form-videos-for-ad/s-script4-updated.mp4",
+          "title": "S.Script4 updated",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": "videos-ai-scripting-frame-gen-scene-gen-voiceover/short-form-videos-for-ad",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/meta-ads-google-ads-creatives/videos-ai-scripting-frame-gen-scene-gen-voiceover/short-form-videos-for-ad/s-script4-updated.mp4"
+        },
+        {
+          "id": "meta-ads-google-ads-creatives/videos-ai-scripting-frame-gen-scene-gen-voiceover/short-form-videos-for-ad/s-script5-updated.mp4",
+          "title": "S.script5 updated",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": "videos-ai-scripting-frame-gen-scene-gen-voiceover/short-form-videos-for-ad",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/meta-ads-google-ads-creatives/videos-ai-scripting-frame-gen-scene-gen-voiceover/short-form-videos-for-ad/s-script5-updated.mp4"
+        },
+        {
+          "id": "meta-ads-google-ads-creatives/videos-ai-scripting-frame-gen-scene-gen-voiceover/short-form-videos-for-ad/script2-updated.mp4",
+          "title": "script2 updated",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": "videos-ai-scripting-frame-gen-scene-gen-voiceover/short-form-videos-for-ad",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/meta-ads-google-ads-creatives/videos-ai-scripting-frame-gen-scene-gen-voiceover/short-form-videos-for-ad/script2-updated.mp4"
+        }
+      ]
+    },
+    {
+      "id": "motion-graphics-using-claude",
+      "title": "Motion Graphics using claude",
+      "slug": "motion-graphics-using-claude",
+      "totalItems": 6,
+      "subcategories": [],
+      "items": [
+        {
+          "id": "motion-graphics-using-claude/how-i-edit-my-reels-with-claude-youtube-16x9-v5.mp4",
+          "title": "how i edit my reels with claude youtube 16x9 v5",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/motion-graphics-using-claude/how-i-edit-my-reels-with-claude-youtube-16x9-v5.mp4"
+        },
+        {
+          "id": "motion-graphics-using-claude/how-i-edit-reel-v3.mp4",
+          "title": "how i edit reel v3",
+          "type": "video",
+          "extension": ".mp4",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/motion-graphics-using-claude/how-i-edit-reel-v3.mp4"
+        },
+        {
+          "id": "motion-graphics-using-claude/story-1.png",
+          "title": "story 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/motion-graphics-using-claude/story-1.png"
+        },
+        {
+          "id": "motion-graphics-using-claude/thumbnail.png",
+          "title": "thumbnail",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/motion-graphics-using-claude/thumbnail.png"
+        },
+        {
+          "id": "motion-graphics-using-claude/thumbnail3.png",
+          "title": "thumbnail3",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/motion-graphics-using-claude/thumbnail3.png"
+        },
+        {
+          "id": "motion-graphics-using-claude/workflow-video-reel-pipeline.pdf",
+          "title": "Workflow Video Reel Pipeline",
+          "type": "document",
+          "extension": ".pdf",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/motion-graphics-using-claude/workflow-video-reel-pipeline.pdf"
+        }
+      ]
+    },
+    {
+      "id": "pitch-deck-creation",
+      "title": "Pitch Deck Creation",
+      "slug": "pitch-deck-creation",
+      "totalItems": 3,
+      "subcategories": [],
+      "items": [
+        {
+          "id": "pitch-deck-creation/aiera-care-emaania-mottukal-2026.pdf",
+          "title": "Aiera Care Emaania Mottukal 2026",
+          "type": "document",
+          "extension": ".pdf",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/pitch-deck-creation/aiera-care-emaania-mottukal-2026.pdf"
+        },
+        {
+          "id": "pitch-deck-creation/marsan-global-deck.pdf",
+          "title": "MarSan Global Deck",
+          "type": "document",
+          "extension": ".pdf",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/pitch-deck-creation/marsan-global-deck.pdf"
+        },
+        {
+          "id": "pitch-deck-creation/stampsize-deck-combined.pdf",
+          "title": "STAMPSIZE Deck Combined",
+          "type": "document",
+          "extension": ".pdf",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/pitch-deck-creation/stampsize-deck-combined.pdf"
+        }
+      ]
+    },
+    {
+      "id": "product-brouchere-image-enhancement",
+      "title": "Product Brouchere Image enhancement",
+      "slug": "product-brouchere-image-enhancement",
+      "totalItems": 20,
+      "subcategories": [],
+      "items": [
+        {
+          "id": "product-brouchere-image-enhancement/f-sensor.png",
+          "title": "F Sensor",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-brouchere-image-enhancement/f-sensor.png"
+        },
+        {
+          "id": "product-brouchere-image-enhancement/f.png",
+          "title": "F",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-brouchere-image-enhancement/f.png"
+        },
+        {
+          "id": "product-brouchere-image-enhancement/gatewat-sensor.png",
+          "title": "Gatewat Sensor",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-brouchere-image-enhancement/gatewat-sensor.png"
+        },
+        {
+          "id": "product-brouchere-image-enhancement/gateway-sensor-1.png",
+          "title": "Gateway Sensor 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-brouchere-image-enhancement/gateway-sensor-1.png"
+        },
+        {
+          "id": "product-brouchere-image-enhancement/gateway-1.jpg",
+          "title": "Gateway 1",
+          "type": "image",
+          "extension": ".jpg",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-brouchere-image-enhancement/gateway-1.jpg"
+        },
+        {
+          "id": "product-brouchere-image-enhancement/gateway.jpg",
+          "title": "Gateway",
+          "type": "image",
+          "extension": ".jpg",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-brouchere-image-enhancement/gateway.jpg"
+        },
+        {
+          "id": "product-brouchere-image-enhancement/iq-pro-sensor-1.png",
+          "title": "IQ Pro Sensor 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-brouchere-image-enhancement/iq-pro-sensor-1.png"
+        },
+        {
+          "id": "product-brouchere-image-enhancement/iq-pro-sensor.png",
+          "title": "IQ Pro Sensor",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-brouchere-image-enhancement/iq-pro-sensor.png"
+        },
+        {
+          "id": "product-brouchere-image-enhancement/iq-sensor.png",
+          "title": "IQ Sensor",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-brouchere-image-enhancement/iq-sensor.png"
+        },
+        {
+          "id": "product-brouchere-image-enhancement/iq-pro-2.jpg",
+          "title": "IQ Pro 2",
+          "type": "image",
+          "extension": ".jpg",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-brouchere-image-enhancement/iq-pro-2.jpg"
+        },
+        {
+          "id": "product-brouchere-image-enhancement/iq-pro.jpg",
+          "title": "IQ Pro",
+          "type": "image",
+          "extension": ".jpg",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-brouchere-image-enhancement/iq-pro.jpg"
+        },
+        {
+          "id": "product-brouchere-image-enhancement/iq.jpg",
+          "title": "IQ",
+          "type": "image",
+          "extension": ".jpg",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-brouchere-image-enhancement/iq.jpg"
+        },
+        {
+          "id": "product-brouchere-image-enhancement/l-sensor-1.png",
+          "title": "L Sensor 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-brouchere-image-enhancement/l-sensor-1.png"
+        },
+        {
+          "id": "product-brouchere-image-enhancement/l-sensor.png",
+          "title": "L sensor",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-brouchere-image-enhancement/l-sensor.png"
+        },
+        {
+          "id": "product-brouchere-image-enhancement/l-1.jpg",
+          "title": "L 1",
+          "type": "image",
+          "extension": ".jpg",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-brouchere-image-enhancement/l-1.jpg"
+        },
+        {
+          "id": "product-brouchere-image-enhancement/l.jpg",
+          "title": "L",
+          "type": "image",
+          "extension": ".jpg",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-brouchere-image-enhancement/l.jpg"
+        },
+        {
+          "id": "product-brouchere-image-enhancement/so-sensor-1.png",
+          "title": "SO Sensor 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-brouchere-image-enhancement/so-sensor-1.png"
+        },
+        {
+          "id": "product-brouchere-image-enhancement/so-sensor.png",
+          "title": "SO Sensor",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-brouchere-image-enhancement/so-sensor.png"
+        },
+        {
+          "id": "product-brouchere-image-enhancement/so-1.jpg",
+          "title": "SO 1",
+          "type": "image",
+          "extension": ".jpg",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-brouchere-image-enhancement/so-1.jpg"
+        },
+        {
+          "id": "product-brouchere-image-enhancement/so.jpg",
+          "title": "SO",
+          "type": "image",
+          "extension": ".jpg",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-brouchere-image-enhancement/so.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product-designing-using-ai",
+      "title": "Product Designing using AI",
+      "slug": "product-designing-using-ai",
+      "totalItems": 11,
+      "subcategories": [],
+      "items": [
+        {
+          "id": "product-designing-using-ai/1.png",
+          "title": "1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-designing-using-ai/1.png"
+        },
+        {
+          "id": "product-designing-using-ai/2-1.png",
+          "title": "2 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-designing-using-ai/2-1.png"
+        },
+        {
+          "id": "product-designing-using-ai/2.png",
+          "title": "2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-designing-using-ai/2.png"
+        },
+        {
+          "id": "product-designing-using-ai/3.png",
+          "title": "3",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-designing-using-ai/3.png"
+        },
+        {
+          "id": "product-designing-using-ai/4.png",
+          "title": "4",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-designing-using-ai/4.png"
+        },
+        {
+          "id": "product-designing-using-ai/5.png",
+          "title": "5",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-designing-using-ai/5.png"
+        },
+        {
+          "id": "product-designing-using-ai/6-1.png",
+          "title": "6 1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-designing-using-ai/6-1.png"
+        },
+        {
+          "id": "product-designing-using-ai/6.png",
+          "title": "6",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-designing-using-ai/6.png"
+        },
+        {
+          "id": "product-designing-using-ai/7.png",
+          "title": "7",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-designing-using-ai/7.png"
+        },
+        {
+          "id": "product-designing-using-ai/final1.png",
+          "title": "Final1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-designing-using-ai/final1.png"
+        },
+        {
+          "id": "product-designing-using-ai/mabkhara-product-playbook.pdf",
+          "title": "Mabkhara Product Playbook",
+          "type": "document",
+          "extension": ".pdf",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/product-designing-using-ai/mabkhara-product-playbook.pdf"
+        }
+      ]
+    },
+    {
+      "id": "social-media-post",
+      "title": "Social Media Post",
+      "slug": "social-media-post",
+      "totalItems": 34,
+      "subcategories": [
+        "graphic-theme-based-post",
+        "graphic-theme-based-post/kinetic-bold-typography",
+        "linkedin-instragm-post",
+        "problem-carasol",
+        "story-carasol",
+        "trend-based-post"
+      ],
+      "items": [
+        {
+          "id": "social-media-post/graphic-theme-based-post/emotion.png",
+          "title": "emotion",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "graphic-theme-based-post",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/graphic-theme-based-post/emotion.png"
+        },
+        {
+          "id": "social-media-post/graphic-theme-based-post/kinetic-bold-typography/1.png",
+          "title": "1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "graphic-theme-based-post/kinetic-bold-typography",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/graphic-theme-based-post/kinetic-bold-typography/1.png"
+        },
+        {
+          "id": "social-media-post/graphic-theme-based-post/kinetic-bold-typography/2.png",
+          "title": "2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "graphic-theme-based-post/kinetic-bold-typography",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/graphic-theme-based-post/kinetic-bold-typography/2.png"
+        },
+        {
+          "id": "social-media-post/graphic-theme-based-post/kinetic-bold-typography/3.png",
+          "title": "3",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "graphic-theme-based-post/kinetic-bold-typography",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/graphic-theme-based-post/kinetic-bold-typography/3.png"
+        },
+        {
+          "id": "social-media-post/graphic-theme-based-post/risograph.png",
+          "title": "risograph",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "graphic-theme-based-post",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/graphic-theme-based-post/risograph.png"
+        },
+        {
+          "id": "social-media-post/graphic-theme-based-post/simple.png",
+          "title": "simple",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "graphic-theme-based-post",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/graphic-theme-based-post/simple.png"
+        },
+        {
+          "id": "social-media-post/linkedin-instragm-post/1.png",
+          "title": "1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "linkedin-instragm-post",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/linkedin-instragm-post/1.png"
+        },
+        {
+          "id": "social-media-post/linkedin-instragm-post/19.png",
+          "title": "19",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "linkedin-instragm-post",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/linkedin-instragm-post/19.png"
+        },
+        {
+          "id": "social-media-post/linkedin-instragm-post/2.png",
+          "title": "2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "linkedin-instragm-post",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/linkedin-instragm-post/2.png"
+        },
+        {
+          "id": "social-media-post/linkedin-instragm-post/20.png",
+          "title": "20",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "linkedin-instragm-post",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/linkedin-instragm-post/20.png"
+        },
+        {
+          "id": "social-media-post/linkedin-instragm-post/21.png",
+          "title": "21",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "linkedin-instragm-post",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/linkedin-instragm-post/21.png"
+        },
+        {
+          "id": "social-media-post/linkedin-instragm-post/22.png",
+          "title": "22",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "linkedin-instragm-post",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/linkedin-instragm-post/22.png"
+        },
+        {
+          "id": "social-media-post/linkedin-instragm-post/23.png",
+          "title": "23",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "linkedin-instragm-post",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/linkedin-instragm-post/23.png"
+        },
+        {
+          "id": "social-media-post/linkedin-instragm-post/24.png",
+          "title": "24",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "linkedin-instragm-post",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/linkedin-instragm-post/24.png"
+        },
+        {
+          "id": "social-media-post/linkedin-instragm-post/25.png",
+          "title": "25",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "linkedin-instragm-post",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/linkedin-instragm-post/25.png"
+        },
+        {
+          "id": "social-media-post/linkedin-instragm-post/3.png",
+          "title": "3",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "linkedin-instragm-post",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/linkedin-instragm-post/3.png"
+        },
+        {
+          "id": "social-media-post/linkedin-instragm-post/4.png",
+          "title": "4",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "linkedin-instragm-post",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/linkedin-instragm-post/4.png"
+        },
+        {
+          "id": "social-media-post/linkedin-instragm-post/5.png",
+          "title": "5",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "linkedin-instragm-post",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/linkedin-instragm-post/5.png"
+        },
+        {
+          "id": "social-media-post/problem-carasol/1.png",
+          "title": "1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "problem-carasol",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/problem-carasol/1.png"
+        },
+        {
+          "id": "social-media-post/problem-carasol/2.png",
+          "title": "2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "problem-carasol",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/problem-carasol/2.png"
+        },
+        {
+          "id": "social-media-post/problem-carasol/3.png",
+          "title": "3",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "problem-carasol",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/problem-carasol/3.png"
+        },
+        {
+          "id": "social-media-post/problem-carasol/4.png",
+          "title": "4",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "problem-carasol",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/problem-carasol/4.png"
+        },
+        {
+          "id": "social-media-post/problem-carasol/5.png",
+          "title": "5",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "problem-carasol",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/problem-carasol/5.png"
+        },
+        {
+          "id": "social-media-post/story-carasol/1.png",
+          "title": "1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "story-carasol",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/story-carasol/1.png"
+        },
+        {
+          "id": "social-media-post/story-carasol/2.png",
+          "title": "2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "story-carasol",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/story-carasol/2.png"
+        },
+        {
+          "id": "social-media-post/story-carasol/3.png",
+          "title": "3",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "story-carasol",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/story-carasol/3.png"
+        },
+        {
+          "id": "social-media-post/story-carasol/4.png",
+          "title": "4",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "story-carasol",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/story-carasol/4.png"
+        },
+        {
+          "id": "social-media-post/story-carasol/5.png",
+          "title": "5",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "story-carasol",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/story-carasol/5.png"
+        },
+        {
+          "id": "social-media-post/story-carasol/6.png",
+          "title": "6",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "story-carasol",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/story-carasol/6.png"
+        },
+        {
+          "id": "social-media-post/trend-based-post/avengers-doomsday-trend.png",
+          "title": "Avengers doomsday trend",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "trend-based-post",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/trend-based-post/avengers-doomsday-trend.png"
+        },
+        {
+          "id": "social-media-post/trend-based-post/fifa-2026-trend.png",
+          "title": "Fifa 2026 trend",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "trend-based-post",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/trend-based-post/fifa-2026-trend.png"
+        },
+        {
+          "id": "social-media-post/trend-based-post/ghost-rider-trend.png",
+          "title": "Ghost rider trend",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "trend-based-post",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/trend-based-post/ghost-rider-trend.png"
+        },
+        {
+          "id": "social-media-post/trend-based-post/instagram-couple-trend.png",
+          "title": "instagram couple trend",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "trend-based-post",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/trend-based-post/instagram-couple-trend.png"
+        },
+        {
+          "id": "social-media-post/trend-based-post/spiderman-bnd-trend.png",
+          "title": "Spiderman BND trend",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": "trend-based-post",
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/social-media-post/trend-based-post/spiderman-bnd-trend.png"
+        }
+      ]
+    },
+    {
+      "id": "website-design-preview",
+      "title": "Website Design Preview",
+      "slug": "website-design-preview",
+      "totalItems": 5,
+      "subcategories": [],
+      "items": [
+        {
+          "id": "website-design-preview/1.png",
+          "title": "1",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/website-design-preview/1.png"
+        },
+        {
+          "id": "website-design-preview/2.png",
+          "title": "2",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/website-design-preview/2.png"
+        },
+        {
+          "id": "website-design-preview/3.png",
+          "title": "3",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/website-design-preview/3.png"
+        },
+        {
+          "id": "website-design-preview/4.png",
+          "title": "4",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/website-design-preview/4.png"
+        },
+        {
+          "id": "website-design-preview/5.png",
+          "title": "5",
+          "type": "image",
+          "extension": ".png",
+          "subcategory": null,
+          "url": "https://jfizwpruwrjmsnoytucw.supabase.co/storage/v1/object/public/portfolio-assets/website-design-preview/5.png"
+        }
+      ]
+    }
+  ]
+}
