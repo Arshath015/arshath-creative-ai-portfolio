@@ -33,12 +33,12 @@ const jetBrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Arshath Farwyz — AI Creative Engineer",
+  title: "Arshath Farwyz: AI Creative Engineer",
   description:
     "Creative engineering, generative filmmaking, brand systems, and image-to-CAD work by Arshath Farwyz.",
   metadataBase: new URL("https://arshathfarwyz.lovable.app"),
   openGraph: {
-    title: "Arshath Farwyz — AI Creative Engineer",
+    title: "Arshath Farwyz: AI Creative Engineer",
     description:
       "Production creative-AI systems, generative films, and visual engineering.",
     type: "website",

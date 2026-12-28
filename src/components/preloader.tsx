@@ -293,7 +293,7 @@ export default function Preloader() {
         </motion.p>
       </div>
 
-      <span className="sr-only">Arshath Farwyz — AI Creative Engineer</span>
+      <span className="sr-only">Arshath Farwyz, AI Creative Engineer</span>
       <button
         className="portfolio-preloader__skip font-mono"
         type="button"

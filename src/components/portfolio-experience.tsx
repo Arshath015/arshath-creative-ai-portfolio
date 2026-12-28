@@ -191,35 +191,35 @@ const systemBlocks = [
 
 const experience = [
   {
-    period: "MAR 2026 — PRESENT",
+    period: "MAR 2026 - PRESENT",
     organization: "Stampsize",
     role: "AI Creative Engineer",
     location: "Bangalore",
     impact: "Fashion catalogue systems / STAMP OS",
   },
   {
-    period: "MAY 2025 — FEB 2026",
+    period: "MAY 2025 - FEB 2026",
     organization: "Altossa Projects LLP",
     role: "AI Engineer, Interior Visualization",
     location: "Hyderabad",
     impact: "Image-to-CAD / 80% faster drafting",
   },
   {
-    period: "DEC 2024 — MAY 2025",
+    period: "DEC 2024 - MAY 2025",
     organization: "Syncorb",
     role: "AI / ML Developer Intern",
     location: "Chennai",
     impact: "Applied AI / model workflows",
   },
   {
-    period: "DEC 2023 — JAN 2024",
+    period: "DEC 2023 - JAN 2024",
     organization: "Smart Knower",
     role: "AI Intern",
     location: "Chennai",
     impact: "AI / ML foundations",
   },
   {
-    period: "2021 — 2025",
+    period: "2021 - 2025",
     organization: "B.S. Abdur Rahman Crescent Institute",
     role: "B.Tech, AI & Data Science",
     location: "Chennai",
@@ -276,7 +276,7 @@ const categoryDisplayTitles: Record<string, string> = {
   "ai-packaging-design": "AI Packaging Design",
   "ai-tool-test-for-video-gen": "AI Video Generation Tests",
   "ai-video-s-model-concept-for-clothing-brand":
-    "AI Video Model Concepts — Clothing",
+    "AI Video Model Concepts: Clothing",
   "cad-conversion": "CAD Conversion",
   "cosmetics-foundation-catalogue-asset-creations-per-skus":
     "Cosmetics Foundation Catalogue",
@@ -901,7 +901,7 @@ function MediaVisual({ asset }: { asset: AssetRecord }) {
       <img
         className="media-image"
         src={asset.item.url}
-        alt={`${getDisplayTitle(asset)} — ${getCategoryDisplayTitle(asset.category)}`}
+        alt={`${getDisplayTitle(asset)}, ${getCategoryDisplayTitle(asset.category)}`}
         loading="lazy"
         decoding="async"
         onError={() => setUnavailable(true)}
@@ -1230,7 +1230,7 @@ function DeckSlideMedia({
       <img
         className="deck-slide-image"
         src={encodeURI(asset.item.url)}
-        alt={`${title} — ${getCategoryDisplayTitle(asset.category)}`}
+        alt={`${title}, ${getCategoryDisplayTitle(asset.category)}`}
         loading={eager ? "eager" : "lazy"}
         decoding={eager ? "sync" : "async"}
         onLoad={(event) => {
@@ -2588,7 +2588,7 @@ function Lightbox({
               <img
                 className="lightbox-image"
                 src={asset.item.url}
-                alt={`${title} — ${getCategoryDisplayTitle(asset.category)}`}
+                alt={`${title}, ${getCategoryDisplayTitle(asset.category)}`}
                 onError={() => setImageUnavailable(true)}
               />
             )
@@ -3841,7 +3841,7 @@ export default function PortfolioExperience() {
                   {copyState === "copied"
                     ? "Email copied"
                     : copyState === "failed"
-                      ? "Copy failed — use the email link"
+                      ? "Copy failed. Use the email link"
                       : ""}
                 </span>
               </div>
